@@ -62,6 +62,25 @@ header.solid{background:rgba(23,18,15,.92);backdrop-filter:blur(10px);border-bot
 .bar .btn{padding:.7rem 1.3rem;font-size:.74rem}
 @media(max-width:900px){.nav-l,.nav-r a.lnk{display:none}.bar{grid-template-columns:auto 1fr;}.nav-r{grid-column:2}.logo{text-align:left}}
 
+.burger{display:none;width:46px;height:46px;background:none;border:1px solid var(--line);color:inherit;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:0}
+.burger span{display:block;width:22px;height:1.5px;background:var(--bone);transition:.3s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mmenu{display:none}
+@media(max-width:900px){
+.burger{display:flex}
+.bar{grid-template-columns:1fr auto;height:76px}
+.nav-r{gap:.7rem}
+.bar .btn{padding:.7rem 1rem}
+.mmenu{display:flex;flex-direction:column;position:fixed;z-index:49;inset:76px 0 0 0;background:#17120F;padding:1.5rem 1.4rem 2rem;gap:.2rem;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-8px);transition:.3s}
+.mmenu.open{opacity:1;visibility:visible;transform:none}
+.mmenu a{font-family:var(--serif);font-size:2rem;text-decoration:none;color:var(--bone);padding:1rem 0;border-bottom:1px solid var(--line)}
+.mmenu a.mcall{margin-top:1.5rem;font-family:var(--sans,inherit);font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-align:center;background:var(--bone);color:var(--ink);border:0;padding:1.1rem}
+body.menu-open{overflow:hidden}
+}
+@media(max-width:420px){.bar .btn{display:none}}
+
 /* HERO */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
 .hero .bg{position:absolute;inset:0}
@@ -237,9 +256,17 @@ dialog .btn{margin-top:.6rem;background:var(--ink);color:var(--bone);border-colo
       <a class="lnk" href="#opiniones">Opiniones</a>
       <a class="lnk" href="#contacto">Contacto</a>
       <a class="btn" href="tel:+34971798464" data-reservar>Reservar</a>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
     </nav>
   </div>
 </header>
+<nav class="mmenu" id="mmenu" aria-label="Menú móvil">
+    <a href="#servicios">Servicios</a>
+    <a href="#salon">El salón</a>
+    <a href="#opiniones">Opiniones</a>
+    <a href="#contacto">Contacto</a>
+    <a class="mcall" href="tel:+34971798464" data-reservar>Reservar cita · 971 79 84 64</a>
+  </nav>
 
 <main id="top">
 <!-- HERO -->
@@ -491,6 +518,13 @@ dialog .btn{margin-top:.6rem;background:var(--ink);color:var(--bone);border-colo
    escribirlo aquí (formato internacional sin +, ej. '34600123456') y los botones
    «Reservar» abrirán WhatsApp en lugar de llamar. */
 var WHATSAPP='';
+(function(){var b=document.getElementById('burger'),m=document.getElementById('mmenu');if(!b||!m)return;
+function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');document.body.classList.toggle('menu-open',o);document.getElementById('hd').classList.toggle('solid',o||window.scrollY>40)}
+b.addEventListener('click',function(){set(!m.classList.contains('open'))});
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+window.addEventListener('resize',function(){if(innerWidth>900)set(false)});})();
+
 if(WHATSAPP){document.querySelectorAll('[data-reservar]').forEach(function(a){a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Hola, quisiera reservar una cita en Peluquería Inés Iglesias.');a.target='_blank';a.rel='noopener'})}
 (function(){
   /* cabecera sólida al hacer scroll */
