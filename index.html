@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peluquería Inés Iglesias · Peluquería y Estética en Palma</title>
+<meta name="description" content="Peluquería Inés Iglesias en Sa Vileta - Son Rapinya, Palma: cortes, color, balayage, keratina, recogidos y tratamientos de estética con atención personalizada.">
+<meta name="theme-color" content="#17120F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  ============ NOTAS PARA EL CLIENTE / DISEÑADOR ============
+  DATOS VERIFICADOS (fuentes públicas: ficha de Google vía mallorca.com, Fresha, directorios):
+    Dirección: Camí de Son Rapinya, 42, 07013 Palma (Sa Vileta - Son Rapinya)
+    Teléfono: 971 79 84 64
+    Horario: mar-vie 09:00-19:00 · sáb 09:00-14:00 · lunes y domingo cerrado (CONFIRMAR con el salón)
+    Valoración Google: 4,6 (más de 200 reseñas)
+  FOTOS: las tres imágenes son PROVISIONALES (Unsplash, licencia libre). Sustituir por las del salón.
+  RESEÑAS: las 3 tarjetas son opiniones públicas antiguas de un directorio, NO de Google. Sustituir por
+           reseñas reales de Google con permiso del cliente.
+  PRECIOS: no hay precios publicados; se invita a reservar/consultar.
+  REDES: Instagram @inesiglesiaspeluqueria · Facebook /PeluqueriaInesIglesias · Reservas en Fresha.
+  LEGAL: completar titular/NIF en la política de cookies (zona marcada en amarillo).
+-->
+<style>
+:root{
+  --ink:#17120F; --ink-2:#221B17; --bone:#F1E9DD; --bone-2:#E6DBCB; --blush:#E7B9A5; --wine:#6E2B38; --wine-2:#85364a; --gold:#C9A46A;
+  --serif:'Bodoni Moda',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --line:rgba(241,233,221,.16); --line-d:rgba(23,18,15,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ink);color:var(--bone);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1200px,90%);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,3.6vw,3rem)}
+em{font-style:italic;color:var(--blush)}
+.eyebrow{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--gold);display:block;margin-bottom:1.1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.9rem;background:var(--bone);color:var(--ink);text-decoration:none;font-weight:600;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--bone);transition:.3s;cursor:pointer;font-family:var(--sans)}
+.btn:hover{background:var(--blush);border-color:var(--blush)}
+.btn.line{background:transparent;color:var(--bone);border-color:rgba(241,233,221,.5)}
+.btn.line:hover{background:var(--bone);color:var(--ink)}
+.btn.wine{background:var(--wine);border-color:var(--wine);color:#fff}
+.btn.wine:hover{background:var(--wine-2);border-color:var(--wine-2)}
+.todo{background:#fff1b8;color:var(--ink);padding:.05rem .45rem;border-radius:3px;font-size:.92em}
+
+/* HEADER */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.35s}
+header.solid{background:rgba(23,18,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:88px;gap:1rem}
+.nav-l,.nav-r{display:flex;gap:2rem;align-items:center}
+.nav-r{justify-content:flex-end}
+.bar a.lnk{text-decoration:none;font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;position:relative}
+.bar a.lnk::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:var(--blush);transition:.3s}
+.bar a.lnk:hover::after{width:100%}
+.logo{text-decoration:none;text-align:center;line-height:1}
+.logo b{display:block;font-family:var(--serif);font-weight:500;font-size:1.9rem;letter-spacing:.04em}
+.logo small{display:block;font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);margin-top:.5rem}
+.bar .btn{padding:.7rem 1.3rem;font-size:.74rem}
+@media(max-width:900px){.nav-l,.nav-r a.lnk{display:none}.bar{grid-template-columns:auto 1fr;}.nav-r{grid-column:2}.logo{text-align:left}}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:grayscale(.25) contrast(1.05);animation:zoom 22s ease-out both}
+@keyframes zoom{from{transform:scale(1.1)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,18,15,.55) 0%,rgba(23,18,15,.25) 35%,rgba(23,18,15,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:10rem 0 4.5rem}
+.hero h1{font-size:clamp(4.4rem,15vw,12.5rem);line-height:.86;font-weight:500;letter-spacing:-.025em}
+.hero h1 em{display:block;padding-left:.5em}
+.hero .sub{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.8rem;border-top:1px solid rgba(241,233,221,.3)}
+.hero .sub p{max-width:28rem;font-size:1rem;color:rgba(241,233,221,.85)}
+.hero .sub p strong{display:block;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;font-weight:600}
+.hero .cta{display:flex;gap:.9rem;flex-wrap:wrap}
+.rail{position:absolute;right:2.2%;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;z-index:2;font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:rgba(241,233,221,.7)}
+@media(max-width:900px){.rail{display:none}}
+
+/* STRIP */
+.strip{background:var(--ink-2);border-bottom:1px solid var(--line)}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.s{padding:2.2rem 2rem;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:.3rem}
+.s small{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.s strong{font-family:var(--serif);font-weight:500;font-size:1.5rem;line-height:1.2}
+.s p{color:rgba(241,233,221,.7);font-size:.92rem}
+.s .lk{margin-top:.5rem;align-self:flex-start;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor}
+.s .lk:hover{color:var(--blush)}
+.s.call{background:var(--wine);border-right:0}
+.s.call small{color:#f0c9bb}
+.s.call strong{font-size:2rem}
+.s.call .btn{margin-top:.7rem;align-self:flex-start}
+.badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600}
+.badge i{width:9px;height:9px;border-radius:50%;background:#888;display:inline-block}
+.badge.open i{background:#4cc47c;box-shadow:0 0 0 4px rgba(76,196,124,.22)}
+.badge.closed i{background:#e0584b}
+@media(max-width:860px){.s-grid{grid-template-columns:1fr}.s{border-right:0;border-bottom:1px solid var(--line)}}
+
+section{padding:6.5rem 0}
+
+/* CIFRAS */
+.stats{background:var(--bone);color:var(--ink)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;text-align:center}
+.stat b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(3rem,6vw,5rem);line-height:1;color:var(--wine)}
+.stat span{display:block;margin-top:.7rem;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#4a423b}
+.stat .st{color:var(--gold);letter-spacing:.3em;margin-top:.5rem;font-size:1rem}
+.stats{padding:4.5rem 0}
+@media(max-width:700px){.stats .wrap{grid-template-columns:1fr}}
+
+/* SERVICIOS */
+.serv-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3.5rem}
+.serv-head p{max-width:26rem;color:rgba(241,233,221,.7)}
+.tabs{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem}
+.tab-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.tab-list button{background:none;border:0;border-bottom:1px solid var(--line);color:rgba(241,233,221,.55);text-align:left;padding:1.5rem 0;font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.4rem);cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:.3s}
+.tab-list button span{font-family:var(--sans);font-size:.75rem;letter-spacing:.2em;color:var(--gold)}
+.tab-list button:hover{color:var(--bone);padding-left:.6rem}
+.tab-list button[aria-selected="true"]{color:var(--blush);padding-left:.6rem}
+.panel{display:none;animation:fade .5s ease}
+.panel.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.panel .intro{color:rgba(241,233,221,.75);margin-bottom:1.6rem;max-width:34rem}
+.panel ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.panel li{padding:.95rem 0;border-bottom:1px solid var(--line);font-size:1rem}
+.panel li small{display:block;color:rgba(241,233,221,.55);font-size:.82rem}
+.panel .btn{margin-top:2rem}
+@media(max-width:900px){.tabs{grid-template-columns:1fr;gap:2.5rem}.panel ul{grid-template-columns:1fr}}
+
+/* SALON */
+.about{background:var(--bone);color:var(--ink)}
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about .photo{aspect-ratio:4/5;overflow:hidden}
+.about .photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
+.about .photo:hover img{transform:scale(1.04)}
+.about h2 em{color:var(--wine)}
+.about .eyebrow{color:var(--wine)}
+.feat{list-style:none;margin-top:2.2rem;display:grid;gap:0}
+.feat li{display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.3rem 0;border-top:1px solid var(--line-d)}
+.feat li:last-child{border-bottom:1px solid var(--line-d)}
+.feat span{font-family:var(--serif);font-style:italic;color:var(--wine);font-size:1.3rem}
+.feat h3{font-size:1.3rem;margin-bottom:.25rem}
+.feat p{color:#4a423b;font-size:.95rem}
+@media(max-width:900px){.about .grid{grid-template-columns:1fr;gap:3rem}}
+
+/* NOVIAS */
+.bridal{position:relative;padding:8rem 0;overflow:hidden;background:var(--wine)}
+.bridal .bg{position:absolute;inset:0;opacity:.28;mix-blend-mode:luminosity}
+.bridal .bg img{width:100%;height:100%;object-fit:cover}
+.bridal .wrap{position:relative;text-align:center;max-width:46rem}
+.bridal h2{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:1.3rem}
+.bridal h2 em{color:#f6cdbd}
+.bridal p{color:rgba(255,255,255,.85);margin-bottom:2rem}
+.bridal .cta{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* OPINIONES */
+.rate{display:flex;align-items:center;gap:2rem;flex-wrap:wrap;margin:1.5rem 0 3rem}
+.rate b{font-family:var(--serif);font-weight:500;font-size:5rem;line-height:1;color:var(--blush)}
+.rate .stars{color:var(--gold);letter-spacing:.3em;font-size:1.2rem}
+.rate p{color:rgba(241,233,221,.75);font-size:.95rem}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.rev{padding:2rem;border:1px solid var(--line);background:var(--ink-2)}
+.rev .stars{color:var(--gold);letter-spacing:.3em;margin-bottom:1rem}
+.rev p{font-family:var(--serif);font-style:italic;font-size:1.15rem;line-height:1.5}
+.rev .who{margin-top:1.2rem;font-family:var(--sans);font-style:normal;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+@media(max-width:900px){.rev-grid{grid-template-columns:1fr}}
+
+/* CONTACTO */
+.contact{background:var(--ink-2);border-top:1px solid var(--line)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;margin-top:3rem}
+.c-info{display:grid;gap:1.8rem}
+.blk{border-top:1px solid var(--line);padding-top:1.1rem}
+.blk b{display:block;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem;font-weight:600}
+.blk .big{font-family:var(--serif);font-size:1.6rem;line-height:1.3;text-decoration:none;display:block}
+.blk .big:hover{color:var(--blush)}
+.blk .cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{color:var(--blush);font-weight:700}
+.hours-note{font-size:.78rem;color:rgba(241,233,221,.5);margin-top:.7rem}
+.social{display:flex;gap:1.4rem;flex-wrap:wrap}
+.social a{font-size:.85rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.social a:hover{color:var(--blush)}
+.map{position:relative;min-height:480px;background:var(--ink);border:1px solid var(--line);overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.6) contrast(1.05)}
+.map .ask{position:absolute;inset:0;display:flex;flex-direction:column;gap:1rem;align-items:center;justify-content:center;padding:2rem;text-align:center;font-size:.9rem;color:rgba(241,233,221,.8)}
+@media(max-width:900px){.c-grid{grid-template-columns:1fr;gap:3rem}.map{min-height:340px}}
+footer{background:#0f0b09;color:rgba(241,233,221,.55);padding:1.8rem 0;font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.linkbtn{background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline}
+
+/* FLOTANTES */
+.fab{position:fixed;left:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:.6rem;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;padding:.85rem 1.3rem;border-radius:999px;box-shadow:0 12px 28px -8px rgba(0,0,0,.6);transition:.25s}
+.fab:hover{background:var(--wine-2);transform:translateY(-2px)}
+.fab svg{width:18px;height:18px;fill:#fff}
+@media(max-width:600px){.fab span{display:none}.fab{padding:.9rem}}
+.to-top{position:fixed;right:18px;bottom:18px;z-index:60;width:48px;height:48px;border-radius:50%;border:1px solid rgba(241,233,221,.4);background:var(--ink);color:var(--bone);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--blush);color:var(--ink);border-color:var(--blush)}
+.to-top svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cookies{position:fixed;left:50%;bottom:18px;z-index:90;width:min(780px,94%);transform:translate(-50%,170%);background:var(--bone);color:var(--ink);box-shadow:0 24px 60px -15px rgba(0,0,0,.7);padding:1.3rem 1.5rem;display:flex;gap:1.1rem 1.5rem;align-items:center;flex-wrap:wrap;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cookies.show{transform:translate(-50%,0)}
+.cookies p{flex:1 1 320px;font-size:.86rem;line-height:1.55;color:#3d352f}
+.cookies .linkbtn{color:var(--wine);font-weight:700}
+.cookies .acts{display:flex;gap:.7rem;flex-wrap:wrap}
+.cookies .btn{padding:.7rem 1.2rem;font-size:.74rem}
+.cookies .btn.line{color:var(--ink);border-color:rgba(23,18,15,.4)}
+.cookies .btn.line:hover{background:var(--ink);color:var(--bone)}
+.cookies .btn:not(.line){background:var(--ink);color:var(--bone);border-color:var(--ink)}
+.cookies .btn:not(.line):hover{background:var(--wine);border-color:var(--wine)}
+dialog{margin:auto;max-width:560px;width:92%;border:0;padding:2rem;background:var(--bone);color:var(--ink)}
+dialog::backdrop{background:rgba(10,7,5,.7)}
+dialog h3{font-size:1.7rem;margin-bottom:1rem}
+dialog p{font-size:.92rem;color:#4a423b;margin-bottom:.8rem}
+dialog .btn{margin-top:.6rem;background:var(--ink);color:var(--bone);border-color:var(--ink)}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap bar">
+    <nav class="nav-l" aria-label="Principal">
+      <a class="lnk" href="#servicios">Servicios</a>
+      <a class="lnk" href="#salon">El salón</a>
+    </nav>
+    <a class="logo" href="#top" aria-label="Peluquería Inés Iglesias">
+      <b>Inés Iglesias</b><small>Peluquería &amp; Estética</small>
+    </a>
+    <nav class="nav-r" aria-label="Secundario">
+      <a class="lnk" href="#opiniones">Opiniones</a>
+      <a class="lnk" href="#contacto">Contacto</a>
+      <a class="btn" href="https://www.fresha.com/es/lvp/peluqueria-ines-iglesias-cami-de-son-rapinya-sa-vileta-son-rapinya-QvlMYW" target="_blank" rel="noopener">Reservar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" style="padding:0">
+  <div class="bg">
+    <!-- PORTADA: guardar la foto de Facebook como img/portada.jpg (junto a este index.html).
+         Mientras no exista, se muestra una foto provisional de Unsplash. -->
+    <img src="img/portada.jpg" alt="Peluquería Inés Iglesias" fetchpriority="high" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1634480258143-ffb5e6df0029?auto=format&fit=crop&w=2000&q=80'">
+  </div>
+  <span class="rail">Sa Vileta · Son Rapinya · Palma</span>
+  <div class="wrap">
+    <span class="eyebrow">Peluquería &amp; Estética · Palma</span>
+    <h1>Inés<em>Iglesias</em></h1>
+    <div class="sub">
+      <p><strong>Tu salón de siempre</strong>Cortes, color y tratamientos con productos naturales y atención personalizada, en el barrio de Sa Vileta – Son Rapinya.</p>
+      <div class="cta">
+        <a class="btn" href="https://www.fresha.com/es/lvp/peluqueria-ines-iglesias-cami-de-son-rapinya-sa-vileta-son-rapinya-QvlMYW" target="_blank" rel="noopener">Reservar cita</a>
+        <a class="btn line" href="tel:+34971798464">Llamar 971 79 84 64</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIÓN · HORARIO · TELÉFONO -->
+<section class="strip" style="padding:0">
+  <div class="wrap s-grid" style="width:min(1200px,100%)">
+    <div class="s">
+      <small>Ubicación</small>
+      <strong>Camí de Son Rapinya, 42</strong>
+      <p>07013 Palma · Sa Vileta – Son Rapinya</p>
+      <a class="lk" href="https://www.google.com/maps/search/?api=1&query=Cam%C3%AD+de+Son+Rapinya+42+07013+Palma" target="_blank" rel="noopener">Cómo llegar ↗</a>
+    </div>
+    <div class="s">
+      <small>Horario</small>
+      <strong id="todayHours">Mar–Vie 09:00–19:00</strong>
+      <span class="badge" id="openBadge"><i></i><span>Consulta el horario</span></span>
+      <a class="lk" href="#contacto">Ver horario completo</a>
+    </div>
+    <div class="s call">
+      <small>Reserva tu cita</small>
+      <strong>971 79 84 64</strong>
+      <p>Llámanos o reserva online cuando quieras.</p>
+      <a class="btn" href="tel:+34971798464">Llamar ahora</a>
+    </div>
+  </div>
+</section>
+
+<!-- CIFRAS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stat rv"><b>4,6</b><div class="st">★★★★★</div><span>Valoración en Google</span></div>
+    <div class="stat rv"><b>+200</b><span>Reseñas de clientas</span></div>
+    <div class="stat rv"><b>Años</b><span>Clientela de varias generaciones</span></div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="wrap">
+    <div class="serv-head rv">
+      <div><span class="eyebrow">Servicios</span><h2>Todo para tu <em>pelo</em> y tu piel</h2></div>
+      <p>Cuidamos cada detalle, desde el lavado con masaje capilar hasta el último acabado. Productos naturales en todos los servicios.</p>
+    </div>
+    <div class="tabs rv">
+      <div class="tab-list" role="tablist" aria-label="Categorías de servicios">
+        <button role="tab" aria-selected="true" aria-controls="p1" id="t1"><em style="color:inherit;font-style:normal">Peluquería</em><span>01</span></button>
+        <button role="tab" aria-selected="false" aria-controls="p2" id="t2"><em style="color:inherit;font-style:normal">Color</em><span>02</span></button>
+        <button role="tab" aria-selected="false" aria-controls="p3" id="t3"><em style="color:inherit;font-style:normal">Estética</em><span>03</span></button>
+      </div>
+      <div>
+        <div class="panel on" role="tabpanel" id="p1" aria-labelledby="t1">
+          <p class="intro">Cortes y peinados para toda la familia, con el asesoramiento de un equipo que escucha y te explica cada paso.</p>
+          <ul>
+            <li>Corte de señora</li>
+            <li>Corte infantil</li>
+            <li>Peinado y brushing</li>
+            <li>Recogidos y trenzados</li>
+            <li>Permanentes</li>
+            <li>Tratamientos de keratina</li>
+            <li>Alisado vegano</li>
+            <li>Pruebas de peinado de novia</li>
+          </ul>
+          <a class="btn line" href="https://www.fresha.com/es/lvp/peluqueria-ines-iglesias-cami-de-son-rapinya-sa-vileta-son-rapinya-QvlMYW" target="_blank" rel="noopener">Reservar online</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
+          <p class="intro">Color cuidado, con asesoramiento especial en correcciones y en la elección del tono adecuado.</p>
+          <ul>
+            <li>Tintes</li>
+            <li>Mechas</li>
+            <li>Balayage</li>
+            <li>Coloración vegetal<small>a base de plantas</small></li>
+            <li>Matices sin amoniaco ni peróxido</li>
+            <li>Corrección de color</li>
+          </ul>
+          <a class="btn line" href="tel:+34971798464">Consultar por teléfono</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
+          <p class="intro">Un rato para ti: tratamientos de belleza para completar tu visita.</p>
+          <ul>
+            <li>Tratamientos faciales</li>
+            <li>Masajes</li>
+            <li>Manicura y pedicura</li>
+            <li>Tratamientos de uñas</li>
+            <li>Diseño de cejas</li>
+            <li>Depilación</li>
+          </ul>
+          <a class="btn line" href="https://www.fresha.com/es/lvp/peluqueria-ines-iglesias-cami-de-son-rapinya-sa-vileta-son-rapinya-QvlMYW" target="_blank" rel="noopener">Reservar online</a>
+        </div>
+        <p class="hours-note" style="margin-top:1.4rem">Precios: consúltalos al reservar. <span class="todo">El salón puede añadir aquí su tarifa.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EL SALÓN -->
+<section class="about" id="salon">
+  <div class="wrap grid">
+    <div class="photo rv">
+      <!-- FOTO PROVISIONAL (Unsplash): sustituir por foto real del salón -->
+      <img src="https://images.unsplash.com/photo-1633681926035-ec1ac984418a?auto=format&fit=crop&w=1200&q=80" alt="Interior de un salón de peluquería luminoso" loading="lazy">
+    </div>
+    <div class="rv">
+      <span class="eyebrow">El salón</span>
+      <h2>Mucho más que <em>una peluquería</em></h2>
+      <ul class="feat">
+        <li><span>01</span><div><h3>Masaje capilar en el lavado</h3><p>El sello del salón: un momento de calma que las clientas destacan una y otra vez.</p></div></li>
+        <li><span>02</span><div><h3>Atención personalizada</h3><p>Escuchamos lo que quieres, explicamos cada paso y te asesoramos en la elección del tono.</p></div></li>
+        <li><span>03</span><div><h3>Productos naturales</h3><p>Cuidamos tu cabello y su fibra con productos naturales en todos los servicios.</p></div></li>
+        <li><span>04</span><div><h3>Varias generaciones</h3><p>Con Inés al frente desde hace muchos años, muchas familias llevan más de una década con nosotras.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- NOVIAS Y EVENTOS -->
+<section class="bridal">
+  <div class="bg"><img src="https://images.unsplash.com/photo-1621645539688-b4b6a1c3699d?auto=format&fit=crop&w=1800&q=70" alt="" loading="lazy"></div>
+  <div class="wrap rv">
+    <span class="eyebrow">Novias y eventos</span>
+    <h2>Tu día, <em>a tu medida</em></h2>
+    <p>Pruebas de peinado y recogidos para bodas y celebraciones. Cuéntanos al reservar que es una ocasión especial y planificamos el tiempo que necesitas.</p>
+    <div class="cta">
+      <a class="btn" href="tel:+34971798464">Llamar 971 79 84 64</a>
+      <a class="btn line" href="https://www.fresha.com/es/lvp/peluqueria-ines-iglesias-cami-de-son-rapinya-sa-vileta-son-rapinya-QvlMYW" target="_blank" rel="noopener">Reservar online</a>
+    </div>
+  </div>
+</section>
+
+<!-- OPINIONES -->
+<section id="opiniones">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Opiniones</span>
+      <h2>Lo que dicen <em>nuestras clientas</em></h2>
+      <div class="rate">
+        <b>4,6</b>
+        <div><div class="stars">★★★★★</div><p>Valoración media en Google · más de 200 reseñas</p></div>
+      </div>
+    </div>
+    <!-- PROVISIONAL: opiniones públicas de un directorio (no de Google). Sustituir por reseñas reales de Google. -->
+    <div class="rev-grid">
+      <div class="rev rv"><div class="stars">★★★★★</div><p>Siempre un 10. Puntuales, atentas, profesionales.</p><div class="who">Clienta del salón</div></div>
+      <div class="rev rv"><div class="stars">★★★★★</div><p>Fantásticas todas. Me peinaron y maquillaron y me dejaron estupenda. Repetiré seguro.</p><div class="who">Clienta del salón</div></div>
+      <div class="rev rv"><div class="stars">★★★★★</div><p>Muy buena atención, lo recomiendo.</p><div class="who">Clienta · tratamiento facial</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <span class="eyebrow">Contacto</span>
+    <h2>Reserva tu <em>cita</em></h2>
+    <div class="c-grid">
+      <div class="c-info rv">
+        <div class="blk"><b>Teléfono</b>
+          <a class="big" href="tel:+34971798464">971 79 84 64</a>
+          <div class="cta">
+            <a class="btn wine" href="tel:+34971798464">Llamar</a>
+            <a class="btn line" href="https://www.fresha.com/es/lvp/peluqueria-ines-iglesias-cami-de-son-rapinya-sa-vileta-son-rapinya-QvlMYW" target="_blank" rel="noopener">Reservar online</a>
+          </div>
+        </div>
+        <div class="blk"><b>Dirección</b>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&query=Cam%C3%AD+de+Son+Rapinya+42+07013+Palma" target="_blank" rel="noopener">Camí de Son Rapinya, 42<br>07013 Palma · Sa Vileta – Son Rapinya</a>
+        </div>
+        <div class="blk"><b>Horario</b>
+          <table class="hours" id="hoursTable">
+            <tr data-d="1"><td>Lunes</td><td>Cerrado</td></tr>
+            <tr data-d="2"><td>Martes</td><td>09:00–19:00</td></tr>
+            <tr data-d="3"><td>Miércoles</td><td>09:00–19:00</td></tr>
+            <tr data-d="4"><td>Jueves</td><td>09:00–19:00</td></tr>
+            <tr data-d="5"><td>Viernes</td><td>09:00–19:00</td></tr>
+            <tr data-d="6"><td>Sábado</td><td>09:00–14:00</td></tr>
+            <tr data-d="0"><td>Domingo</td><td>Cerrado</td></tr>
+          </table>
+          <p class="hours-note">Horario según la ficha de Google. <span class="todo">Confirmar con el salón.</span></p>
+        </div>
+        <div class="blk"><b>Síguenos</b>
+          <div class="social">
+            <a href="https://www.instagram.com/inesiglesiaspeluqueria/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/PeluqueriaInesIglesias/" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+      </div>
+      <div class="map rv" id="map" data-src="https://maps.google.com/maps?q=Cam%C3%AD%20de%20Son%20Rapinya%2042%2C%2007013%20Palma&z=16&output=embed">
+        <div class="ask" id="mapAsk">
+          <span>El mapa lo ofrece Google y puede instalar cookies de terceros.</span>
+          <button class="btn" type="button" id="mapLoad">Cargar mapa</button>
+          <a href="https://www.google.com/maps/search/?api=1&query=Cam%C3%AD+de+Son+Rapinya+42+07013+Palma" target="_blank" rel="noopener" style="font-size:.85rem">o abrir en Google Maps ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Peluquería Inés Iglesias · Palma</span>
+    <span><button class="linkbtn" type="button" id="cookieOpen">Política de cookies</button></span>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+34971798464" aria-label="Llamar al salón">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+  <span>Llamar</span>
+</a>
+<button class="to-top" id="toTop" type="button" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<div class="cookies" id="cookies" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+  <p>Usamos almacenamiento técnico para recordar tu elección y, solo si lo aceptas, cargamos contenido de terceros como el mapa de Google. No usamos cookies de publicidad. <button class="linkbtn" type="button" id="cookieMore">Más información</button></p>
+  <div class="acts">
+    <button class="btn line" type="button" id="ckReject">Solo necesarias</button>
+    <button class="btn" type="button" id="ckAccept">Aceptar</button>
+  </div>
+</div>
+
+<dialog id="cookieInfo">
+  <h3>Política de cookies</h3>
+  <p><strong>Técnicas:</strong> guardamos en tu navegador tu elección sobre cookies para no volver a preguntarte.</p>
+  <p><strong>Terceros:</strong> las tipografías se cargan desde Google Fonts y las fotos desde Unsplash (provisionales), y el mapa desde Google Maps, que pueden tratar datos como tu dirección IP. El mapa solo se carga si lo aceptas o pulsas «Cargar mapa».</p>
+  <p>No utilizamos cookies de publicidad ni de analítica.</p>
+  <p><span class="todo">Titular de la web, NIF y datos de contacto legales: completar con los datos del cliente.</span></p>
+  <button class="btn" type="button" id="cookieClose">Cerrar</button>
+</dialog>
+
+<script>
+(function(){
+  /* cabecera sólida al hacer scroll */
+  var hd=document.getElementById('hd');
+  function s(){hd.classList.toggle('solid',window.scrollY>40)}
+  window.addEventListener('scroll',s,{passive:true}); s();
+
+  /* pestañas de servicios */
+  var tabs=document.querySelectorAll('.tab-list button');
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.setAttribute('aria-selected','false')});
+      document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+      t.setAttribute('aria-selected','true');
+      document.getElementById(t.getAttribute('aria-controls')).classList.add('on');
+    });
+  });
+
+  /* aparición al hacer scroll */
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+    els.forEach(function(e,i){e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)});
+  }
+  document.getElementById('y').textContent=new Date().getFullYear();
+
+  /* flecha de subir */
+  var b=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){b.classList.toggle('show',window.scrollY>500)},{passive:true});
+  b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+
+/* Horario y estado "abierto ahora" (hora de Madrid) */
+(function(){
+  var H={1:[],2:[[540,1140]],3:[[540,1140]],4:[[540,1140]],5:[[540,1140]],6:[[540,840]],0:[]};
+  var days=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  function hm(m){var h=Math.floor(m/60),n=m%60;return (h<10?'0':'')+h+':'+(n<10?'0':'')+n}
+  function now(){
+    var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),o={};
+    p.forEach(function(x){o[x.type]=x.value});
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    return {d:map[o.weekday],m:parseInt(o.hour,10)%24*60+parseInt(o.minute,10)};
+  }
+  var t=now(), badge=document.getElementById('openBadge'), txt=badge.querySelector('span'), open=null;
+  H[t.d].forEach(function(s){if(t.m>=s[0]&&t.m<s[1])open=s;});
+  if(open){badge.className='badge open';txt.textContent='Abierto ahora · hasta las '+hm(open[1]);}
+  else{
+    var next=null,label='';
+    for(var i=0;i<8&&!next;i++){
+      var d=(t.d+i)%7, list=H[d];
+      for(var j=0;j<list.length;j++){
+        if(i>0||list[j][0]>t.m){next=list[j];label=i===0?'hoy':(i===1?'mañana':'el '+days[d]);break;}
+      }
+    }
+    badge.className='badge closed';
+    txt.textContent='Cerrado ahora'+(next?' · abre '+label+' a las '+hm(next[0]):'');
+  }
+  var row=document.querySelector('#hoursTable tr[data-d="'+t.d+'"]');
+  if(row){row.classList.add('today');document.getElementById('todayHours').textContent='Hoy: '+row.children[1].textContent;}
+})();
+
+/* Cookies + mapa bajo consentimiento */
+(function(){
+  var KEY='ines_cookies', box=document.getElementById('cookies');
+  function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  function loadMap(){
+    var m=document.getElementById('map'), a=document.getElementById('mapAsk');
+    if(m.querySelector('iframe'))return;
+    var f=document.createElement('iframe');
+    f.src=m.getAttribute('data-src'); f.loading='lazy'; f.referrerPolicy='no-referrer-when-downgrade';
+    f.title='Mapa de Peluquería Inés Iglesias';
+    m.appendChild(f); if(a)a.remove();
+  }
+  var c=get();
+  if(!c) setTimeout(function(){box.classList.add('show')},700);
+  if(c==='all') loadMap();
+  document.getElementById('ckAccept').onclick=function(){set('all');box.classList.remove('show');loadMap()};
+  document.getElementById('ckReject').onclick=function(){set('necessary');box.classList.remove('show')};
+  document.getElementById('mapLoad').onclick=loadMap;
+  var dlg=document.getElementById('cookieInfo');
+  function open(){ if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); }
+  document.getElementById('cookieMore').onclick=open;
+  document.getElementById('cookieOpen').onclick=open;
+  document.getElementById('cookieClose').onclick=function(){dlg.close?dlg.close():dlg.removeAttribute('open')};
+})();
+</script>
+</body>
+</html>
